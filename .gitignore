@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# report/paper is submitted separately
+lab-reports/
+
+# local backup of the original utils.py
+utils.py.orig
+
+# misc
+.DS_Store
+*.zip
